@@ -138,3 +138,9 @@ test('glob matching', () => {
   assert.ok(matchGlob('src/{a,b}/*.js', 'src/b/x.js'));
   assert.ok(!matchGlob('src/*.js', 'src/a/x.js'));
 });
+
+test('secret scanning stays quick on one endless word', () => {
+  const t = Date.now();
+  scanSecrets('a-'.repeat(100_000));
+  assert.ok(Date.now() - t < 5_000);
+});

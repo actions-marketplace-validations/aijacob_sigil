@@ -18,7 +18,7 @@ const PATTERNS = [
   { type: 'google-api-key', re: /\bAIza[0-9A-Za-z_-]{35}\b/g },
   { type: 'npm-token', re: /\bnpm_[A-Za-z0-9]{36}\b/g },
   { type: 'jwt', re: /\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}/g },
-  { type: 'url-credentials', re: /\b[a-z][a-z0-9+.-]*:\/\/[^\s:@/]+:[^\s@/]{3,}@[^\s/]+/gi },
+  { type: 'url-credentials', re: /\b[a-z][a-z0-9+.-]{0,40}:\/\/[^\s:@/]+:[^\s@/]{3,}@[^\s/]+/gi },
 ];
 
 const ASSIGNMENT = /\b(password|passwd|pwd|secret|api[_-]?key|apikey|access[_-]?key|auth[_-]?token|token|client[_-]?secret)\b\s*[:=]\s*["']([^"'\s]{8,})["']/gi;
