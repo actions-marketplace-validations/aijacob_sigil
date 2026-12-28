@@ -15,4 +15,4 @@ node bin/sigil.js demo
   or the console) need a test that shows the attack being blocked.
 - Good first issues are labelled `good first issue`.
 
-By contributing you agree your work is released under the MIT license.
+By contributing you agree your work is released under the Apache 2.0 license.

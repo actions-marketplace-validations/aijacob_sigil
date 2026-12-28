@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/aijacob/sigil/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/aijacob/sigil/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/license-Apache_2.0-blue"></a>
   <a href="https://securityscorecards.dev/viewer/?uri=github.com/aijacob/sigil"><img alt="OpenSSF Scorecard" src="https://api.securityscorecards.dev/projects/github.com/aijacob/sigil/badge"></a>
   <img alt="zero runtime dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-brightgreen">
 </p>
@@ -306,4 +306,10 @@ Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## License
 
-MIT © [Athul Iyju Jacob](https://www.athuliyjujacob.com)
+Apache 2.0 © [Athul Iyju Jacob](https://www.athuliyjujacob.com)
+
+**Using sigil in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/sigil/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with sigil](https://img.shields.io/badge/made_with-sigil-blue)](https://github.com/aijacob/sigil)
+```
