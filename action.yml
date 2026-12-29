@@ -1,4 +1,4 @@
-name: sigil
+name: sigil agent teams
 description: Run sigil agent teams in CI. Fix failing builds, work labelled issues or run recipes, with receipts and a pull request.
 author: Athul Iyju Jacob
 branding:
