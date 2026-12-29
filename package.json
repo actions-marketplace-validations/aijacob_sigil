@@ -21,6 +21,7 @@
     "bench/",
     "README.md",
     "LICENSE",
+    "NOTICE",
     "SECURITY.md",
     "THREAT-MODEL.md",
     "CHANGELOG.md"
@@ -49,7 +50,7 @@
     "devtools"
   ],
   "author": "Athul Iyju Jacob (https://www.athuliyjujacob.com)",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/aijacob/sigil#readme",
   "repository": {
     "type": "git",

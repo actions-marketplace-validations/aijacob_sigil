@@ -6,6 +6,7 @@
 
 - The GitHub Action is now called "sigil agent teams", because GitHub Marketplace names must be unique. `uses: aijacob/sigil` is unchanged.
 - The secret scan stays quick on very long words.
+- The license is now Apache 2.0 instead of MIT, with a NOTICE file that credits Athul Iyju Jacob. Versions already released stay under MIT.
 - Published on npm as `@aijacob/sigil` (npm refused the plain `sigil` name as too close to an existing package). Install with `npm install -g @aijacob/sigil` or run `npx @aijacob/sigil`; the `sigil` command is unchanged. The Claude Code plugin, MCP setup and generated schedules now install from npm instead of GitHub.
 
 ## 1.0.0
