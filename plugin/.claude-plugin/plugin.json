@@ -6,7 +6,7 @@
   "author": { "name": "Athul Iyju Jacob", "url": "https://www.athuliyjujacob.com" },
   "homepage": "https://github.com/aijacob/sigil#readme",
   "repository": "https://github.com/aijacob/sigil",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["agents", "orchestration", "receipts", "code-review", "security", "budgets", "worktrees"],
   "mcpServers": {
     "sigil": { "command": "npx", "args": ["-y", "@aijacob/sigil", "mcp"] }
